@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "excebymn",
-  "seed": "#F4CCB7",
-  "seedFromAvatar": true,
+  "seed": "#3B82F6",
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
@@ -20,8 +20,8 @@
   "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
-    "name": "",
-    "subtitle": "i build everything i thinked of",
+    "name": "excebymn",
+    "subtitle": "I build everything I think of",
     "typing": true,
     "avatarShape": "gem",
     "chips": [
@@ -31,7 +31,7 @@
       },
       {
         "icon": "code",
-        "label": "Vue - Javascript - anything i can"
+        "label": "Vue - TypeScript - Rust"
       }
     ]
   },
@@ -44,15 +44,23 @@
       },
       {
         "icon": "code",
-        "label": "Mostly frontend"
-      },
-      {
-        "icon": "brand:archlinux",
-        "label": "I Use arch linux btw"
+        "label": "Web, desktop, and CLI apps"
       },
       {
         "icon": "music_note",
-        "label": "I love hearing music"
+        "label": "Building Michie, an offline music player"
+      },
+      {
+        "icon": "terminal",
+        "label": "Writing my own Rust CLI toolkit"
+      },
+      {
+        "icon": "brand:archlinux",
+        "label": "I use Arch Linux btw"
+      },
+      {
+        "icon": "headphones",
+        "label": "I love listening to music"
       }
     ]
   },
@@ -60,27 +68,85 @@
     "title": "Tech stack",
     "groups": [
       {
-        "title": "Main",
+        "title": "Languages",
         "items": [
           {
             "icon": "brand:typescript",
             "label": "TypeScript"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
             "icon": "brand:javascript",
             "label": "JavaScript"
           },
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:php",
+            "label": "PHP"
+          }
+        ]
+      },
+      {
+        "title": "Frameworks",
+        "items": [
           {
             "icon": "brand:vuedotjs",
             "label": "Vue"
           },
           {
-            "icon": "web",
-            "label": "Anything about web"
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:svelte",
+            "label": "Svelte"
+          },
+          {
+            "icon": "brand:laravel",
+            "label": "Laravel"
+          },
+          {
+            "icon": "brand:tauri",
+            "label": "Tauri"
+          },
+          {
+            "icon": "brand:tailwindcss",
+            "label": "Tailwind CSS"
+          }
+        ]
+      },
+      {
+        "title": "Data and deploy",
+        "items": [
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          },
+          {
+            "icon": "brand:sqlite",
+            "label": "SQLite"
+          },
+          {
+            "icon": "brand:vite",
+            "label": "Vite"
+          },
+          {
+            "icon": "brand:vercel",
+            "label": "Vercel"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
           }
         ]
       },
@@ -97,15 +163,15 @@
           },
           {
             "icon": "brand:inkscape",
-            "label": "inkspace"
+            "label": "Inkscape"
           },
           {
-            "icon": "brand:github",
-            "label": "canva"
+            "icon": "palette",
+            "label": "Canva"
           },
           {
-            "icon": "brand:github",
-            "label": "and lot"
+            "icon": "more_horiz",
+            "label": "And more"
           }
         ]
       }
@@ -144,10 +210,6 @@
       {
         "icon": "brand:github",
         "url": "https://github.com/excebymn"
-      },
-      {
-        "icon": "brand:github",
-        "url": "https://wa.me/6287846395250"
       }
     ],
     "variant": "chip",
@@ -156,12 +218,6 @@
   },
   "buttons": {
     "items": [
-      {
-        "icon": "language",
-        "label": "My website",
-        "url": "https://example.com",
-        "style": "filled"
-      },
       {
         "icon": "book_2",
         "label": "All repositories",
