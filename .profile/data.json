@@ -1,17 +1,17 @@
 {
- "key": "6ec8c7d6",
+ "key": "a4e9139e",
  "stars": 1,
- "contributions": 333,
+ "contributions": 334,
  "repos": 18,
  "followers": 1,
  "languages": [
   [
    "JavaScript",
-   14019775
+   14028466
   ],
   [
    "CSS",
-   5243199
+   5251735
   ],
   [
    "HTML",
@@ -19,15 +19,15 @@
   ],
   [
    "TypeScript",
-   911919
+   946302
+  ],
+  [
+   "Vue",
+   409919
   ],
   [
    "Rust",
    353589
-  ],
-  [
-   "Vue",
-   324255
   ],
   [
    "SCSS",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 7,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 15
  },
  "pins": [],
@@ -148,7 +148,7 @@
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "TypeScript",
+   "language": "Vue",
    "topics": []
   },
   {
